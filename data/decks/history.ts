@@ -1,0 +1,30 @@
+import type { Word } from '../types.js';
+import { p1, p2, p3 } from '../w.js';
+
+export const history: Word[] = [
+  p1('Albert Einstein'), p1('Isaac Newton'), p1('Galileo Galilei'), p1('Leonardo da Vinci'), p1('Charles Darwin'),
+  p1('Marie Curie'), p1('Nikola Tesla'), p1('Thomas Edison'), p1('Alexander Graham Bell'), p2('Benjamin Franklin'),
+  p2('Louis Pasteur'), p2('Alexander Fleming'), p2('Stephen Hawking'), p2('Ada Lovelace'), p3('Alan Turing'),
+  p3('Gregor Mendel'), p3('Rosalind Franklin'), p3('Nicolaus Copernicus'), p3('Archimedes'), p3('Pythagoras'),
+  p1('Abraham Lincoln'), p1('George Washington'), p1('John F. Kennedy'), p1('Barack Obama'), p2('Theodore Roosevelt'),
+  p2('Franklin D. Roosevelt'), p2('Thomas Jefferson'), p3('Ulysses S. Grant'), p3('Woodrow Wilson'), p3('Dwight D. Eisenhower'),
+  p1('Winston Churchill'), p1('Napoleon Bonaparte'), p1('Julius Caesar'), p1('Alexander the Great'), p1('Genghis Khan'),
+  p2('Cleopatra'), p2('Queen Elizabeth I'), p2('Queen Victoria'), p2('Henry VIII'), p2('King Tutankhamun'),
+  p2('Charlemagne'), p3('Attila the Hun'), p3('Hannibal'), p3('Ramses II'), p3('Catherine the Great'),
+  p1('Martin Luther King Jr.'), p1('Nelson Mandela'), p1('Mahatma Gandhi'), p1('Rosa Parks'), p2('Malcolm X'),
+  p2('Harriet Tubman'), p2('Frederick Douglass'), p2('Susan B. Anthony'), p3('Sojourner Truth'), p3('Emmeline Pankhurst'),
+  p1('Mother Teresa'), p1('Anne Frank'), p2('Joan of Arc'), p2('Florence Nightingale'), p2('Helen Keller'),
+  p2('Amelia Earhart'), p2('Neil Armstrong'), p2('Yuri Gagarin'), p3('Buzz Aldrin'), p3('Valentina Tereshkova'),
+  p1('Christopher Columbus'), p2('Marco Polo'), p2('Ferdinand Magellan'), p2('Captain James Cook'), p3('Vasco da Gama'),
+  p2('Lewis and Clark'), p3('Ernest Shackleton'), p3('Roald Amundsen'), p3('Ibn Battuta'), p3('Zheng He'),
+  p1('William Shakespeare'), p1('Charles Dickens'), p2('Jane Austen'), p2('Mark Twain'), p2('Ernest Hemingway'),
+  p2('Edgar Allan Poe'), p2('Oscar Wilde'), p2('Agatha Christie'), p2('J.R.R. Tolkien'), p2('Roald Dahl'),
+  p2('Vincent van Gogh'), p2('Pablo Picasso'), p2('Michelangelo'), p2('Claude Monet'), p2('Salvador Dalí'),
+  p2('Frida Kahlo'), p3('Rembrandt'), p3('Andy Warhol'), p3('Jackson Pollock'), p3('Georgia O’Keeffe'),
+  p2('Sigmund Freud'), p2('Karl Marx'), p2('Socrates'), p2('Plato'), p2('Aristotle'),
+  p3('Confucius'), p3('Machiavelli'), p3('Voltaire'), p3('Immanuel Kant'), p3('Friedrich Nietzsche'),
+  p1('Ancient Greece'), p1('The Roman Empire'), p1('Ancient Egypt'), p1('The Middle Ages'), p1('The Renaissance'),
+  p1('The Industrial Revolution'), p1('World War I'), p1('World War II'), p1('The Cold War'), p1('The Moon Landing'),
+  p2('The French Revolution'), p2('The American Revolution'), p2('The Berlin Wall'), p2('The Titanic Disaster'), p2('The Great Depression'),
+  p2('The Gold Rush'), p2('The Silk Road'), p3('The Boston Tea Party'), p3('The Trojan War'), p3('The Black Death'),
+];

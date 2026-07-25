@@ -1,0 +1,31 @@
+import type { Word } from '../types.js';
+import { p1, p2, p3 } from '../w.js';
+
+export const brands: Word[] = [
+  p1('Coca-Cola'), p1('Pepsi'), p1('Fanta'), p1('Sprite'), p2('Dr Pepper'),
+  p1('McDonald’s'), p1('Burger King'), p1('KFC'), p1('Subway'), p1('Domino’s Pizza'),
+  p1('Pizza Hut'), p1('Taco Bell'), p1('Starbucks'), p2('Dunkin’'), p2('Chipotle'),
+  p1('Nestlé'), p1('Kellogg’s'), p1('Heinz'), p2('Cadbury'), p2('Hershey’s'),
+  p1('Oreo'), p1('Pringles'), p1('Nutella'), p2('Ben & Jerry’s'), p2('Haribo'),
+  p1('Nike'), p1('Adidas'), p1('Puma'), p1('Reebok'), p2('Under Armour'),
+  p1('Levi’s'), p1('Gucci'), p1('Chanel'), p1('Louis Vuitton'), p1('Prada'),
+  p2('Versace'), p2('Rolex'), p2('Ray-Ban'), p2('Zara'), p2('H&M'),
+  p1('iPhone'), p1('Microsoft'), p1('Google'), p1('Samsung'), p1('Sony'),
+  p1('IBM'), p1('Intel'), p2('Dell'), p2('Nvidia'), p2('Huawei'),
+  p1('Amazon'), p1('eBay'), p1('PayPal'), p2('Alibaba'), p2('Shopify'),
+  p1('Facebook'), p1('Instagram'), p1('YouTube'), p1('TikTok'), p1('Snapchat'),
+  p1('WhatsApp'), p1('Twitter'), p2('LinkedIn'), p2('Pinterest'), p2('Reddit'),
+  p1('Netflix'), p1('Spotify'), p2('Hulu'), p2('Twitch'), p2('Vimeo'),
+  p1('Toyota'), p1('Honda'), p1('Ford'), p1('BMW'), p1('Mercedes-Benz'),
+  p1('Ferrari'), p1('Lamborghini'), p1('Tesla'), p2('Volkswagen'), p2('Porsche'),
+  p2('Audi'), p2('Jeep'), p2('Harley-Davidson'), p3('Bugatti'), p3('Rolls-Royce'),
+  p1('Lego'), p1('Barbie'), p1('Hot Wheels'), p2('Nerf'), p2('Play-Doh'),
+  p1('Monopoly'), p1('Scrabble'), p1('Jenga'), p1('Uno'), p2('Cluedo'),
+  p1('Nintendo'), p2('Fisher-Price'), p2('Meccano'), p3('Hasbro'), p3('Mattel'),
+  p1('Disney'), p1('Pixar'), p2('Warner Bros.'), p2('Universal Studios'), p3('Paramount'),
+  p1('IKEA'), p1('Walmart'), p1('Costco'), p2('Target'), p2('Home Depot'),
+  p1('Visa'), p1('Mastercard'), p2('American Express'), p2('Western Union'), p3('Goldman Sachs'),
+  p1('FedEx'), p1('UPS'), p2('DHL'), p2('Uber'), p2('Airbnb'),
+  p1('Boeing'), p2('Airbus'), p2('NASA'), p3('SpaceX'), p3('Red Bull'),
+  p1('Colgate'), p1('Gillette'), p2('Dove'), p2('L’Oréal'), p3('Johnson & Johnson'),
+];

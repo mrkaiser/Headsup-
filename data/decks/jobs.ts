@@ -1,0 +1,31 @@
+import type { Word } from '../types.js';
+import { c1, c2, c3 } from '../w.js';
+
+export const jobs: Word[] = [
+  c1('Doctor'), c1('Nurse'), c1('Surgeon'), c1('Dentist'), c1('Pharmacist'),
+  c1('Veterinarian'), c2('Paramedic'), c2('Physiotherapist'), c2('Optometrist'), c3('Anesthesiologist'),
+  c1('Teacher'), c1('Professor'), c1('Librarian'), c2('School Principal'), c2('Tutor'),
+  c1('Firefighter'), c1('Police Officer'), c1('Detective'), c1('Soldier'), c1('Lifeguard'),
+  c2('Security Guard'), c2('Bodyguard'), c2('Spy'), c2('Border Guard'), c3('Bomb Disposal Expert'),
+  c1('Chef'), c1('Baker'), c1('Butcher'), c1('Waiter'), c1('Bartender'),
+  c1('Barista'), c2('Sommelier'), c2('Food Critic'), c2('Sous Chef'), c3('Pastry Chef'),
+  c1('Pilot'), c1('Flight Attendant'), c1('Bus Driver'), c1('Taxi Driver'), c1('Train Conductor'),
+  c1('Sailor'), c1('Astronaut'), c2('Air Traffic Controller'), c2('Truck Driver'), c3('Harbor Pilot'),
+  c1('Farmer'), c1('Fisherman'), c1('Gardener'), c1('Beekeeper'), c2('Shepherd'),
+  c2('Lumberjack'), c2('Miner'), c3('Blacksmith'), c3('Winemaker'), c3('Falconer'),
+  c1('Carpenter'), c1('Plumber'), c1('Electrician'), c1('Painter and Decorator'), c1('Mechanic'),
+  c2('Bricklayer'), c2('Roofer'), c2('Welder'), c2('Locksmith'), c3('Stonemason'),
+  c1('Architect'), c1('Engineer'), c1('Scientist'), c1('Mathematician'), c2('Chemist'),
+  c2('Biologist'), c2('Geologist'), c2('Archaeologist'), c2('Astronomer'), c3('Meteorologist'),
+  c1('Lawyer'), c1('Judge'), c1('Accountant'), c1('Banker'), c2('Real Estate Agent'),
+  c2('Stockbroker'), c2('Insurance Agent'), c2('Tax Inspector'), c3('Actuary'), c3('Auditor'),
+  c1('Actor'), c1('Singer'), c1('Dancer'), c1('Comedian'), c1('Magician'),
+  c1('Clown'), c1('Juggler'), c2('Acrobat'), c2('Ventriloquist'), c2('Puppeteer'),
+  c1('Artist'), c1('Photographer'), c1('Writer'), c1('Journalist'), c1('News Anchor'),
+  c2('Film Director'), c2('Cameraman'), c2('Stunt Double'), c2('Makeup Artist'), c3('Sound Engineer'),
+  c1('Hairdresser'), c1('Barber'), c1('Tailor'), c2('Fashion Designer'), c2('Shoemaker'),
+  c2('Massage Therapist'), c2('Personal Trainer'), c2('Yoga Instructor'), c3('Manicurist'), c3('Tattoo Artist'),
+  c1('Cashier'), c1('Shopkeeper'), c1('Salesperson'), c1('Receptionist'), c1('Cleaner'),
+  c1('Postal Worker'), c1('Delivery Driver'), c2('Janitor'), c2('Garbage Collector'), c2('Window Cleaner'),
+  c1('Programmer'), c2('Web Designer'), c2('Data Analyst'), c3('Ethical Hacker'), c3('Auctioneer'),
+];

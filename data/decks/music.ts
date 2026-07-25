@@ -1,0 +1,32 @@
+import type { Word } from '../types.js';
+import { c1, c2, c3, p1, p2, p3 } from '../w.js';
+
+export const music: Word[] = [
+  p1('The Beatles'), p1('Elvis Presley'), p1('Michael Jackson'), p1('Madonna'), p1('Queen'),
+  p1('The Rolling Stones'), p1('Pink Floyd'), p1('Led Zeppelin'), p1('AC/DC'), p1('Nirvana'),
+  p1('Bob Marley'), p1('Bob Dylan'), p1('David Bowie'), p1('Prince'), p1('Jimi Hendrix'),
+  p1('Whitney Houston'), p1('Aretha Franklin'), p1('Stevie Wonder'), p1('Ray Charles'), p2('Marvin Gaye'),
+  p1('Frank Sinatra'), p2('Louis Armstrong'), p2('Ella Fitzgerald'), p2('Johnny Cash'), p2('Dolly Parton'),
+  p1('Taylor Swift'), p1('Beyoncé'), p1('Rihanna'), p1('Adele'), p1('Lady Gaga'),
+  p1('Ariana Grande'), p1('Billie Eilish'), p1('Dua Lipa'), p1('Katy Perry'), p1('Bruno Mars'),
+  p1('Ed Sheeran'), p1('Justin Bieber'), p1('Justin Timberlake'), p1('Shakira'), p1('Jennifer Lopez'),
+  p1('Drake'), p1('Kanye West'), p1('Jay-Z'), p1('Eminem'), p1('Snoop Dogg'),
+  p2('Kendrick Lamar'), p2('Nicki Minaj'), p2('Cardi B'), p2('Travis Scott'), p2('Post Malone'),
+  p2('Tupac Shakur'), p2('The Notorious B.I.G.'), p2('Missy Elliott'), p3('Lauryn Hill'), p3('Run-DMC'),
+  p1('Coldplay'), p1('U2'), p1('Maroon 5'), p1('Imagine Dragons'), p2('The Killers'),
+  p2('Red Hot Chili Peppers'), p2('Foo Fighters'), p2('Green Day'), p2('Blink-182'), p2('Linkin Park'),
+  p2('Metallica'), p2('Guns N’ Roses'), p2('Bon Jovi'), p2('Aerosmith'), p2('The Who'),
+  p2('The Beach Boys'), p2('Fleetwood Mac'), p2('The Eagles'), p2('ABBA'), p2('Bee Gees'),
+  p1('Spice Girls'), p1('Backstreet Boys'), p2('NSYNC'), p1('One Direction'), p1('BTS'),
+  p2('Blackpink'), p2('Britney Spears'), p2('Christina Aguilera'), p2('Mariah Carey'), p2('Celine Dion'),
+  p2('Elton John'), p2('Billy Joel'), p2('Bruce Springsteen'), p2('Paul McCartney'), p2('John Lennon'),
+  p2('Mozart'), p2('Beethoven'), p2('Bach'), p3('Tchaikovsky'), p3('Chopin'),
+  p3('Vivaldi'), p3('Handel'), p3('Igor Stravinsky'), p3('Andrea Bocelli'), p3('Luciano Pavarotti'),
+  p2('Daft Punk'), p2('Calvin Harris'), p3('Avicii'), p3('Deadmau5'), p3('Skrillex'),
+  p2('The Weeknd'), p2('Sam Smith'), p2('Harry Styles'), p2('Olivia Rodrigo'), p3('SZA'),
+  c1('Guitar'), c1('Piano'), c1('Drum Kit'), c1('Violin'), c1('Trumpet'),
+  c1('Saxophone'), c1('Flute'), c2('Cello'), c2('Harp'), c2('Banjo'),
+  c2('Accordion'), c2('Ukulele'), c2('Harmonica'), c2('Tambourine'), c3('Bagpipes'),
+  c1('Microphone'), c1('Headphones'), c2('Karaoke'), c2('Orchestra'), c2('Choir'),
+  c1('Concert'), c2('Music Festival'), c2('Vinyl Record'), c3('Metronome'), c3('Conductor’s Baton'),
+];

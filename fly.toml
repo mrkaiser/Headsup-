@@ -1,0 +1,43 @@
+# fly.io configuration for the Heads Up web app.
+#
+# Rename `app` to whatever you called yours (or let `fly launch` do it), then:
+#   fly deploy
+#
+# No volumes and no Postgres: the word database is baked into the image at
+# build time and is read-only at runtime, so machines are fully disposable.
+
+app = "headsup"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8080"
+  NODE_ENV = "production"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  # A party game is idle most of the time; let it scale to zero between rounds.
+  min_machines_running = 0
+  processes = ["app"]
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 200
+    hard_limit = 250
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "10s"
+    method = "GET"
+    path = "/api/healthz"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
+  cpus = 1

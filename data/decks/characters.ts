@@ -1,0 +1,30 @@
+import type { Word } from '../types.js';
+import { p1, p2, p3 } from '../w.js';
+
+export const characters: Word[] = [
+  p1('Mickey Mouse'), p1('Minnie Mouse'), p1('Donald Duck'), p1('Goofy'), p1('Pluto'),
+  p1('Bugs Bunny'), p1('Daffy Duck'), p1('Porky Pig'), p1('Tweety Bird'), p1('Road Runner'),
+  p1('Wile E. Coyote'), p1('Popeye'), p1('Betty Boop'), p2('Woody Woodpecker'), p2('Felix the Cat'),
+  p1('Homer Simpson'), p1('Bart Simpson'), p1('Lisa Simpson'), p1('Marge Simpson'), p2('Ned Flanders'),
+  p1('Peter Griffin'), p1('Stewie Griffin'), p1('Eric Cartman'), p2('Kenny McCormick'), p2('Rick Sanchez'),
+  p1('Patrick Star'), p1('Squidward'), p1('Mr. Krabs'), p2('Sandy Cheeks'), p2('Plankton'),
+  p1('Shaggy Rogers'), p1('Velma Dinkley'), p2('Fred Jones'), p2('Daphne Blake'), p2('Scrappy-Doo'),
+  p1('Winnie the Pooh'), p1('Tigger'), p1('Eeyore'), p1('Piglet'), p2('Christopher Robin'),
+  p2('Luna Lovegood'), p1('Hermione Granger'), p1('Ron Weasley'), p1('Albus Dumbledore'), p1('Lord Voldemort'),
+  p2('Severus Snape'), p2('Hagrid'), p2('Draco Malfoy'), p3('Dobby'), p3('Sirius Black'),
+  p1('Frodo Baggins'), p1('Gandalf'), p1('Gollum'), p2('Bilbo Baggins'), p2('Legolas'),
+  p2('Aragorn'), p3('Samwise Gamgee'), p1('Sherlock Holmes'), p2('Doctor Watson'), p2('Professor Moriarty'),
+  p1('Robin Hood'), p1('King Arthur'), p2('Merlin'), p2('Sir Lancelot'), p3('Friar Tuck'),
+  p1('Wendy Darling'), p1('Captain Hook'), p1('Tinker Bell'), p1('Alice in Wonderland'), p1('The Mad Hatter'),
+  p1('The Cheshire Cat'), p1('The Queen of Hearts'), p2('Veruca Salt'), p2('Oompa Loompa'), p2('Matilda'),
+  p1('Pinocchio'), p1('Geppetto'), p1('Jiminy Cricket'), p1('The Big Bad Wolf'), p1('Little Red Riding Hood'),
+  p1('Goldilocks'), p1('Humpty Dumpty'), p1('The Gingerbread Man'), p2('Rumpelstiltskin'), p2('Hansel and Gretel'),
+  p1('Santa Claus'), p1('The Tooth Fairy'), p1('The Easter Bunny'), p2('Jack Frost'), p2('The Sandman'),
+  p1('Dracula'), p1('Frankenstein’s Monster'), p1('The Wolfman'), p2('The Invisible Man'), p2('Dr. Jekyll and Mr. Hyde'),
+  p2('Phileas Fogg'), p2('Moby Dick'), p2('Captain Ahab'), p2('Long John Silver'), p2('Tom Sawyer'),
+  p2('Huckleberry Finn'), p2('Scrooge'), p2('Tiny Tim'), p3('Oliver Twist'), p3('Miss Havisham'),
+  p2('Miss Marple'), p2('Katniss Everdeen'), p2('Bella Swan'), p2('Percy Jackson'), p3('Atticus Finch'),
+  p1('Elsa'), p1('Olaf'), p1('Simba'), p1('Mufasa'), p1('Timon and Pumbaa'),
+  p1('Nemo'), p1('Dory'), p1('Buzz Lightyear'), p1('Woody the Cowboy'), p2('Mr. Potato Head'),
+  p1('Princess Fiona'), p2('Puss in Boots'), p2('Po the Panda'), p2('Gru'), p3('Remy the Rat'),
+];

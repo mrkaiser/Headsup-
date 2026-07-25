@@ -1,0 +1,31 @@
+import type { Word } from '../types.js';
+import { c1, c2, c3, p1, p2, p3 } from '../w.js';
+
+export const nature: Word[] = [
+  c1('Volcano'), c1('Earthquake'), c1('Tornado'), c1('Hurricane'), c1('Tsunami'),
+  c1('Thunderstorm'), c1('Lightning'), c1('Rainbow'), c1('Blizzard'), c1('Avalanche'),
+  c1('Flood'), c1('Drought'), c1('Wildfire'), c2('Sandstorm'), c2('Hailstorm'),
+  c1('Mountain'), c1('Valley'), c1('Canyon'), c1('Cliff'), c1('Cave'),
+  c1('River'), c1('Lake'), c1('Ocean'), c1('Waterfall'), c1('Beach'),
+  c1('Island'), c1('Desert'), c1('Forest'), c1('Jungle'), c1('Swamp'),
+  c1('Glacier'), c1('Iceberg'), c2('Coral Reef'), c2('Geyser'), c2('Sand Dune'),
+  c1('Tree'), c1('Oak Tree'), c1('Palm Tree'), c1('Cactus'), c1('Bamboo'),
+  c1('Rose'), c1('Sunflower'), c1('Tulip'), c1('Daisy'), c1('Orchid'),
+  c1('Grass'), c1('Moss'), c2('Fern'), c2('Ivy'), c2('Seaweed'),
+  c2('Venus Flytrap'), c2('Mistletoe'), c3('Redwood'), c3('Bonsai'), c3('Truffle'),
+  c1('Sun'), c1('Moon'), c1('Star'), c1('Planet'), c1('Comet'),
+  c1('Meteor'), c1('Galaxy'), c1('Solar System'), c2('Black Hole'), c2('Milky Way'),
+  c2('Constellation'), c2('Solar Eclipse'), c2('Northern Lights'), c3('Supernova'), c3('Asteroid Belt'),
+  p1('Earth'), p1('Mars'), p1('Jupiter'), p1('Saturn'), p1('Venus'),
+  p2('Mercury'), p2('Neptune'), p2('Uranus'), p3('The Big Dipper'), p3('Halley’s Comet'),
+  c1('Telescope'), c1('Microscope'), c1('Magnet'), c1('Battery'), c1('Rocket'),
+  c1('Satellite'), c1('Space Station'), c2('Test Tube'), c2('Bunsen Burner'), c2('Petri Dish'),
+  c1('Skeleton'), c1('Brain'), c1('Heart'), c1('Lungs'), c1('Fossil'),
+  c1('Dinosaur'), c2('Tyrannosaurus Rex'), c2('Triceratops'), c2('Velociraptor'), c3('Woolly Mammoth'),
+  c1('Gravity'), c1('Electricity'), c1('Magnetism'), c2('Evolution'), c2('Photosynthesis'),
+  c2('Gene'), c2('Atom'), c2('Molecule'), c3('Periodic Table'), c3('Chain Reaction'),
+  c1('Gold'), c1('Silver'), c1('Diamond'), c2('Platinum'), c2('Copper'),
+  c2('Crystal'), c2('Quicksand'), c2('Lava'), c3('Amber'), c3('Obsidian'),
+  c1('Snowflake'), c1('Icicle'), c1('Fog'), c1('Cloud'), c1('Wind'),
+  c2('Tide'), c2('Sunrise'), c2('Sunset'), c3('Mirage'), c3('Quicksilver'),
+];

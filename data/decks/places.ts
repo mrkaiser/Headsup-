@@ -1,0 +1,31 @@
+import type { Word } from '../types.js';
+import { p1, p2, p3 } from '../w.js';
+
+export const places: Word[] = [
+  p1('Eiffel Tower'), p1('Statue of Liberty'), p1('Big Ben'), p1('Great Wall of China'), p1('Taj Mahal'),
+  p1('Pyramids of Giza'), p1('Colosseum'), p1('Leaning Tower of Pisa'), p1('Stonehenge'), p1('Mount Rushmore'),
+  p1('Golden Gate Bridge'), p1('Sydney Opera House'), p1('Christ the Redeemer'), p2('Machu Picchu'), p2('Petra'),
+  p2('Chichen Itza'), p2('Angkor Wat'), p2('Sagrada Família'), p2('Brandenburg Gate'), p2('Arc de Triomphe'),
+  p2('Buckingham Palace'), p2('The White House'), p2('Empire State Building'), p2('Burj Khalifa'), p3('Hagia Sophia'),
+  p1('Times Square'), p1('Hollywood Sign'), p1('Central Park'), p2('Las Vegas Strip'), p2('Route 66'),
+  p1('Grand Canyon'), p1('Niagara Falls'), p1('Mount Everest'), p2('Yellowstone'), p2('Yosemite'),
+  p2('Amazon Rainforest'), p2('Sahara Desert'), p2('Great Barrier Reef'), p2('Victoria Falls'), p3('Serengeti'),
+  p2('Mount Fuji'), p2('Kilimanjaro'), p3('Matterhorn'), p3('Uluru'), p3('Death Valley'),
+  p1('Paris'), p1('London'), p1('New York City'), p1('Tokyo'), p1('Rome'),
+  p1('Los Angeles'), p1('Chicago'), p1('San Francisco'), p1('Miami'), p1('Las Vegas'),
+  p1('Sydney'), p1('Toronto'), p1('Berlin'), p1('Madrid'), p1('Barcelona'),
+  p1('Amsterdam'), p1('Venice'), p1('Dublin'), p1('Moscow'), p1('Beijing'),
+  p1('Hong Kong'), p1('Singapore'), p1('Dubai'), p1('Rio de Janeiro'), p1('Cairo'),
+  p2('Istanbul'), p2('Prague'), p2('Vienna'), p2('Lisbon'), p2('Athens'),
+  p2('Stockholm'), p2('Copenhagen'), p2('Reykjavík'), p2('Mumbai'), p2('Seoul'),
+  p2('Bangkok'), p2('Buenos Aires'), p2('Mexico City'), p2('Cape Town'), p2('Marrakesh'),
+  p1('France'), p1('Italy'), p1('Spain'), p1('Germany'), p1('Japan'),
+  p1('China'), p1('India'), p1('Brazil'), p1('Australia'), p1('Canada'),
+  p1('Mexico'), p1('Egypt'), p1('Greece'), p1('Ireland'), p1('Scotland'),
+  p1('Switzerland'), p1('Norway'), p1('Iceland'), p1('Russia'), p1('South Africa'),
+  p2('Argentina'), p2('Portugal'), p2('Netherlands'), p2('Turkey'), p2('Thailand'),
+  p2('Vietnam'), p2('New Zealand'), p2('Kenya'), p2('Morocco'), p2('Peru'),
+  p2('Cuba'), p2('Jamaica'), p2('Nepal'), p3('Mongolia'), p3('Madagascar'),
+  p1('Hawaii'), p1('Alaska'), p1('Texas'), p1('California'), p1('Florida'),
+  p2('Antarctica'), p2('The Bermuda Triangle'), p2('The Vatican'), p3('Silicon Valley'), p3('The Bahamas'),
+];

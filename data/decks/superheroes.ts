@@ -1,0 +1,30 @@
+import type { Word } from '../types.js';
+import { p1, p2, p3 } from '../w.js';
+
+export const superheroes: Word[] = [
+  p1('Superman'), p1('Batman'), p1('Spider-Man'), p1('Wonder Woman'), p1('Iron Man'),
+  p1('Captain America'), p1('The Hulk'), p1('Thor'), p1('Black Widow'), p1('Hawkeye'),
+  p1('Black Panther'), p1('Doctor Strange'), p1('Ant-Man'), p1('Captain Marvel'), p2('Scarlet Witch'),
+  p2('Vision'), p2('War Machine'), p2('Winter Soldier'), p2('Star-Lord'), p2('Groot'),
+  p2('Rocket Raccoon'), p2('Gamora'), p3('Drax the Destroyer'), p3('Nebula'), p3('Mantis'),
+  p1('Wolverine'), p1('Professor X'), p1('Cyclops'), p1('Storm'), p2('Jean Grey'),
+  p2('Beast'), p2('Nightcrawler'), p2('Rogue'), p2('Gambit'), p3('Colossus'),
+  p1('The Flash'), p1('Aquaman'), p1('Green Lantern'), p1('Robin'), p2('Batgirl'),
+  p2('Supergirl'), p2('Nightwing'), p2('Cyborg'), p2('Martian Manhunter'), p3('Zatanna'),
+  p1('Deadpool'), p1('Daredevil'), p2('Punisher'), p2('Ghost Rider'), p2('Blade'),
+  p2('Jessica Jones'), p2('Luke Cage'), p2('Iron Fist'), p3('Moon Knight'), p3('She-Hulk'),
+  p1('The Joker'), p1('Lex Luthor'), p1('The Green Goblin'), p1('Thanos'), p1('Loki'),
+  p1('Magneto'), p1('Doctor Octopus'), p2('The Riddler'), p2('The Penguin'), p2('Two-Face'),
+  p2('Poison Ivy'), p2('Harley Quinn'), p2('Catwoman'), p2('Bane'), p2('Scarecrow'),
+  p2('Venom'), p2('Carnage'), p2('Ultron'), p2('Red Skull'), p3('Kingpin'),
+  p3('Galactus'), p3('Doctor Doom'), p3('Darkseid'), p3('Brainiac'), p3('Mystique'),
+  p1('The Fantastic Four'), p2('Mister Fantastic'), p2('The Invisible Woman'), p2('The Human Torch'), p2('The Thing'),
+  p1('The Avengers'), p1('The Justice League'), p2('The X-Men'), p2('Guardians of the Galaxy'), p3('The Suicide Squad'),
+  p1('Mr. Incredible'), p2('Elastigirl'), p2('Frozone'), p3('Edna Mode'), p3('Syndrome'),
+  p1('The Teenage Mutant Ninja Turtles'), p2('Leonardo the Turtle'), p2('Michelangelo the Turtle'), p2('Shredder'), p3('Splinter'),
+  p1('Power Rangers'), p1('He-Man'), p2('She-Ra'), p2('Captain Planet'), p3('Voltron'),
+  p1('Kryptonite'), p1('The Batmobile'), p1('The Bat-Signal'), p2('Spidey Sense'), p2('Web Shooters'),
+  p2('Thor’s Hammer'), p2('Captain America’s Shield'), p2('Iron Man’s Suit'), p3('The Infinity Gauntlet'), p3('The Invisibility Cloak'),
+  p1('Superhero Cape'), p1('Secret Identity'), p1('Sidekick'), p2('Arch-Nemesis'), p2('Origin Story'),
+  p2('Gotham City'), p2('Metropolis'), p2('Wakanda'), p3('Asgard'), p3('The Batcave'),
+];

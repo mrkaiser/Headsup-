@@ -1,0 +1,31 @@
+import type { Word } from '../types.js';
+import { c1, c2, c3, p1, p2, p3 } from '../w.js';
+
+export const videogames: Word[] = [
+  p1('Super Mario Bros.'), p1('Mario Kart'), p1('The Legend of Zelda'), p1('Donkey Kong'), p1('Sonic the Hedgehog'),
+  p1('Pac-Man'), p1('Tetris'), p1('Space Invaders'), p1('Street Fighter'), p1('Mortal Kombat'),
+  p1('Minecraft'), p1('Fortnite'), p1('Roblox'), p1('Among Us'), p1('Angry Birds'),
+  p1('Candy Crush'), p1('Temple Run'), p1('Fruit Ninja'), p2('Flappy Bird'), p2('Subway Surfers'),
+  p1('Call of Duty'), p1('Halo'), p1('Battlefield'), p2('Counter-Strike'), p2('Overwatch'),
+  p2('Valorant'), p2('Apex Legends'), p2('Rainbow Six Siege'), p3('Team Fortress 2'), p3('Doom'),
+  p1('Grand Theft Auto'), p1('Red Dead Redemption'), p2('Assassin’s Creed'), p2('Far Cry'), p2('Watch Dogs'),
+  p1('The Sims'), p1('SimCity'), p2('Animal Crossing'), p2('Stardew Valley'), p2('Harvest Moon'),
+  p1('Pokémon Go'), p2('Final Fantasy'), p2('Kingdom Hearts'), p2('Chrono Trigger'), p3('Persona 5'),
+  p2('The Witcher'), p2('Skyrim'), p2('Fallout'), p2('Mass Effect'), p2('Dragon Age'),
+  p2('Dark Souls'), p3('Elden Ring'), p3('Bloodborne'), p3('Sekiro'), p3('Hollow Knight'),
+  p2('God of War'), p2('Uncharted'), p2('The Last of Us Part II'), p2('Horizon Zero Dawn'), p3('Ghost of Tsushima'),
+  p2('Resident Evil'), p2('Silent Hill'), p3('Dead Space'), p3('Five Nights at Freddy’s'), p3('Outlast'),
+  p1('Guitar Hero'), p1('Just Dance'), p1('Wii Sports'), p2('Dance Dance Revolution'), p2('Rock Band'),
+  p1('FIFA'), p1('Madden NFL'), p2('NBA 2K'), p2('Rocket League'), p3('Gran Turismo'),
+  p2('Need for Speed'), p2('Forza Horizon'), p3('Burnout'), p3('Crazy Taxi'), p3('Trackmania'),
+  p1('Crash Bandicoot'), p1('Spyro the Dragon'), p2('Rayman'), p2('Ratchet & Clank'), p2('Sly Cooper'),
+  p2('Metroid'), p2('Castlevania'), p2('Mega Man'), p2('Kirby'), p2('Star Fox'),
+  p1('Super Smash Bros.'), p2('Splatoon'), p2('Luigi’s Mansion'), p3('Pikmin'), p3('Xenoblade Chronicles'),
+  p2('League of Legends'), p2('Dota 2'), p2('World of Warcraft'), p2('StarCraft'), p2('Diablo'),
+  p2('Age of Empires'), p2('Civilization'), p3('Total War'), p3('Command & Conquer'), p3('XCOM'),
+  p2('Portal'), p2('Half-Life'), p2('BioShock'), p2('Fall Guys'), p3('Cuphead'),
+  p1('Nintendo Switch'), p1('PlayStation'), p1('Xbox'), p2('Game Boy'), p2('Nintendo 64'),
+  p2('Sega Genesis'), p3('Atari'), p3('Arcade Cabinet'), p3('Virtual Reality Headset'), p3('Steam Deck'),
+  c1('Joystick'), c1('Game Controller'), c1('High Score'), c2('Boss Battle'), c2('Power-Up'),
+  c2('Speedrun'), c2('Respawn'), c3('Loot Box'), c3('Easter Egg'), c3('Pixel Art'),
+];

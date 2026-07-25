@@ -1,0 +1,30 @@
+import type { Word } from '../types.js';
+import { p1, p2, p3 } from '../w.js';
+
+export const tv: Word[] = [
+  p1('Friends'), p1('The Office'), p1('Seinfeld'), p1('How I Met Your Mother'), p1('The Big Bang Theory'),
+  p1('Parks and Recreation'), p1('Brooklyn Nine-Nine'), p1('Modern Family'), p1('Scrubs'), p2('Arrested Development'),
+  p1('Game of Thrones'), p1('Breaking Bad'), p1('Better Call Saul'), p1('Stranger Things'), p1('The Walking Dead'),
+  p1('Lost'), p1('Prison Break'), p1('Dexter'), p2('The Sopranos'), p2('The Wire'),
+  p1('Sherlock'), p1('Doctor Who'), p1('Black Mirror'), p2('Peaky Blinders'), p2('Downton Abbey'),
+  p2('The Crown'), p2('Bridgerton'), p2('Outlander'), p3('Call the Midwife'), p3('Fawlty Towers'),
+  p1('The Simpsons'), p1('South Park'), p1('Family Guy'), p1('Rick and Morty'), p1('SpongeBob SquarePants'),
+  p1('Scooby-Doo'), p1('Tom and Jerry'), p1('Looney Tunes'), p1('The Flintstones'), p2('Avatar: The Last Airbender'),
+  p1('Pokémon'), p2('Dragon Ball Z'), p2('Naruto'), p2('One Piece'), p3('Attack on Titan'),
+  p1('Sesame Street'), p1('Teletubbies'), p2('Blue’s Clues'), p2('Paw Patrol'), p2('Peppa Pig'),
+  p1('The Mandalorian'), p1('The Boys'), p1('Squid Game'), p2('Money Heist'), p2('Narcos'),
+  p2('The West Wing'), p2('House of Cards'), p2('Ozark'), p2('Succession'), p2('Fargo'),
+  p1('Grey’s Anatomy'), p1('House'), p1('ER'), p2('Chicago Fire'), p2('The Good Doctor'),
+  p1('CSI'), p1('NCIS'), p1('Law & Order'), p2('Criminal Minds'), p2('True Detective'),
+  p1('The X-Files'), p2('Twin Peaks'), p2('Fringe'), p2('Westworld'), p3('Battlestar Galactica'),
+  p1('Star Trek'), p2('Firefly'), p2('The Umbrella Academy'), p2('Wednesday'), p2('Riverdale'),
+  p1('Gossip Girl'), p1('Glee'), p1('Gilmore Girls'), p2('Desperate Housewives'), p2('Sex and the City'),
+  p1('American Idol'), p1('The Voice'), p2('Britain’s Got Talent'), p2('Dancing with the Stars'), p2('The X Factor'),
+  p1('Survivor'), p1('Big Brother'), p1('The Amazing Race'), p2('Love Island'), p2('The Bachelor'),
+  p1('MasterChef'), p2('The Great British Bake Off'), p2('Hell’s Kitchen'), p2('Top Gear'), p2('Shark Tank'),
+  p1('Jeopardy!'), p1('Wheel of Fortune'), p2('Who Wants to Be a Millionaire'), p2('The Price Is Right'), p3('Family Feud'),
+  p1('Saturday Night Live'), p2('The Daily Show'), p2('MythBusters'), p2('Planet Earth'), p3('Antiques Roadshow'),
+  p1('Baywatch'), p1('Full House'), p1('The Fresh Prince of Bel-Air'), p2('Cheers'), p2('Frasier'),
+  p2('MASH'), p2('Happy Days'), p2('The Twilight Zone'), p3('I Love Lucy'), p3('Bewitched'),
+  p2('Mad Men'), p2('Sons of Anarchy'), p2('Vikings'), p3('The Last of Us'), p3('Severance'),
+];

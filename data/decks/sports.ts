@@ -1,0 +1,30 @@
+import type { Word } from '../types.js';
+import { c1, c2, c3, p1, p2, p3 } from '../w.js';
+
+export const sports: Word[] = [
+  c1('Soccer'), c1('Basketball'), c1('Baseball'), c1('American Football'), c1('Tennis'),
+  c1('Golf'), c1('Ice Hockey'), c1('Cricket'), c1('Rugby'), c1('Volleyball'),
+  c1('Swimming'), c1('Boxing'), c1('Wrestling'), c1('Gymnastics'), c1('Figure Skating'),
+  c1('Skiing'), c1('Snowboarding'), c1('Surfing'), c1('Skateboarding'), c1('Cycling'),
+  c1('Running'), c1('Marathon'), c1('Bowling'), c1('Badminton'), c1('Table Tennis'),
+  c2('Archery'), c2('Fencing'), c2('Judo'), c2('Karate'), c2('Taekwondo'),
+  c2('Rowing'), c2('Sailing'), c2('Kayaking'), c2('Rock Climbing'), c2('Horse Riding'),
+  c2('Water Polo'), c2('Lacrosse'), c2('Handball'), c2('Softball'), c2('Dodgeball'),
+  c3('Curling'), c3('Bobsled'), c3('Biathlon'), c3('Pole Vault'), c3('Shot Put'),
+  c3('Javelin'), c3('Hurdles'), c3('Triathlon'), c3('Sumo Wrestling'), c3('Polo'),
+  c1('Referee'), c1('Goalkeeper'), c1('Trophy'), c1('Gold Medal'), c1('Stadium'),
+  c1('Scoreboard'), c1('Whistle'), c1('Helmet'), c1('Jersey'), c1('Cheerleader'),
+  c1('Touchdown'), c1('Home Run'), c1('Slam Dunk'), c1('Penalty Kick'), c2('Hat Trick'),
+  c2('Offside'), c2('Red Card'), c2('Free Throw'), c2('Knockout'), c2('Photo Finish'),
+  p1('Olympics'), p1('World Cup'), p1('Super Bowl'), p2('Wimbledon'), p2('Tour de France'),
+  p2('The Masters'), p2('NBA Finals'), p2('World Series'), p3('Stanley Cup'), p3('Ryder Cup'),
+  p1('Michael Jordan'), p1('LeBron James'), p1('Kobe Bryant'), p2('Shaquille O’Neal'), p2('Stephen Curry'),
+  p1('Lionel Messi'), p1('Cristiano Ronaldo'), p1('Pelé'), p2('Diego Maradona'), p2('David Beckham'),
+  p2('Neymar'), p2('Zinedine Zidane'), p3('Ronaldinho'), p3('Kylian Mbappé'), p3('Megan Rapinoe'),
+  p1('Serena Williams'), p2('Venus Williams'), p2('Roger Federer'), p2('Rafael Nadal'), p2('Novak Djokovic'),
+  p2('Andre Agassi'), p3('Billie Jean King'), p1('Tiger Woods'), p3('Jack Nicklaus'), p3('Rory McIlroy'),
+  p1('Muhammad Ali'), p2('Mike Tyson'), p2('Floyd Mayweather'), p3('George Foreman'), p3('Manny Pacquiao'),
+  p1('Usain Bolt'), p2('Michael Phelps'), p2('Simone Biles'), p2('Carl Lewis'), p3('Jesse Owens'),
+  p3('Nadia Comăneci'), p1('Babe Ruth'), p2('Wayne Gretzky'), p2('Tom Brady'), p2('Tony Hawk'),
+  p3('Lewis Hamilton'), p3('Ayrton Senna'), p3('Michael Schumacher'), p3('Jackie Robinson'), p3('Katie Ledecky'),
+];

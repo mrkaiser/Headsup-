@@ -1,0 +1,31 @@
+import type { Word } from '../types.js';
+import { p1, p2, p3 } from '../w.js';
+
+export const celebrities: Word[] = [
+  p1('Tom Hanks'), p1('Meryl Streep'), p1('Denzel Washington'), p1('Morgan Freeman'), p1('Robert De Niro'),
+  p1('Al Pacino'), p1('Jack Nicholson'), p1('Clint Eastwood'), p1('Harrison Ford'), p1('Tom Cruise'),
+  p1('Brad Pitt'), p1('Leonardo DiCaprio'), p1('Johnny Depp'), p1('Keanu Reeves'), p1('Will Smith'),
+  p1('Samuel L. Jackson'), p1('Dwayne Johnson'), p1('Arnold Schwarzenegger'), p1('Sylvester Stallone'), p1('Bruce Willis'),
+  p1('Jackie Chan'), p1('Jim Carrey'), p1('Adam Sandler'), p1('Ben Stiller'), p1('Steve Carell'),
+  p1('Eddie Murphy'), p1('Chris Rock'), p1('Kevin Hart'), p2('Ricky Gervais'), p2('Seth Rogen'),
+  p1('Julia Roberts'), p1('Sandra Bullock'), p1('Nicole Kidman'), p1('Angelina Jolie'), p1('Jennifer Aniston'),
+  p1('Jennifer Lawrence'), p1('Scarlett Johansson'), p1('Emma Stone'), p1('Emma Watson'), p1('Anne Hathaway'),
+  p1('Charlize Theron'), p1('Cate Blanchett'), p2('Viola Davis'), p2('Octavia Spencer'), p1('Halle Berry'),
+  p1('Reese Witherspoon'), p1('Kate Winslet'), p2('Helena Bonham Carter'), p2('Tilda Swinton'), p2('Judi Dench'),
+  p1('Ryan Reynolds'), p1('Ryan Gosling'), p1('Chris Hemsworth'), p1('Chris Evans'), p2('Chris Pratt'),
+  p1('Robert Downey Jr.'), p1('Mark Ruffalo'), p2('Paul Rudd'), p1('Matt Damon'), p1('Ben Affleck'),
+  p2('Matthew McConaughey'), p2('Christian Bale'), p2('Joaquin Phoenix'), p2('Heath Ledger'), p2('Daniel Radcliffe'),
+  p2('Timothée Chalamet'), p2('Zendaya'), p2('Tom Holland'), p2('Margot Robbie'), p2('Florence Pugh'),
+  p1('Oprah Winfrey'), p1('Ellen DeGeneres'), p2('Jimmy Fallon'), p2('Jimmy Kimmel'), p2('Conan O’Brien'),
+  p2('David Letterman'), p2('Stephen Colbert'), p2('Trevor Noah'), p2('John Oliver'), p2('Graham Norton'),
+  p1('Gordon Ramsay'), p2('Jamie Oliver'), p2('Martha Stewart'), p2('Guy Fieri'), p3('Anthony Bourdain'),
+  p1('Kim Kardashian'), p2('Kylie Jenner'), p2('Paris Hilton'), p2('Khloé Kardashian'), p3('Kris Jenner'),
+  p1('David Attenborough'), p2('Bear Grylls'), p2('Steve Irwin'), p2('Neil deGrasse Tyson'), p3('Bill Nye'),
+  p1('Steven Spielberg'), p2('Quentin Tarantino'), p2('Martin Scorsese'), p2('Christopher Nolan'), p2('Alfred Hitchcock'),
+  p2('Tim Burton'), p3('Wes Anderson'), p3('Greta Gerwig'), p3('Spike Lee'), p3('James Cameron'),
+  p1('Elon Musk'), p1('Bill Gates'), p1('Steve Jobs'), p2('Mark Zuckerberg'), p2('Jeff Bezos'),
+  p1('Marilyn Monroe'), p1('Audrey Hepburn'), p1('Charlie Chaplin'), p2('James Dean'), p2('Grace Kelly'),
+  p2('Elizabeth Taylor'), p2('Humphrey Bogart'), p2('Cary Grant'), p2('Bruce Lee'), p2('Robin Williams'),
+  p2('Betty White'), p2('Danny DeVito'), p2('Whoopi Goldberg'), p2('Nicolas Cage'), p2('John Travolta'),
+  p2('Hugh Jackman'), p2('Idris Elba'), p2('Michael B. Jordan'), p3('Pedro Pascal'), p3('Cillian Murphy'),
+];

@@ -1,0 +1,33 @@
+import type { Word } from '../types.js';
+import { c1, c2, c3 } from '../w.js';
+
+export const household: Word[] = [
+  c1('Sofa'), c1('Armchair'), c1('Coffee Table'), c1('Bookshelf'), c1('Dining Table'),
+  c1('Bed'), c1('Pillow'), c1('Blanket'), c1('Mattress'), c1('Nightstand'),
+  c1('Wardrobe'), c1('Dresser'), c1('Mirror'), c1('Lamp'), c1('Chandelier'),
+  c1('Curtains'), c1('Rug'), c1('Doormat'), c1('Picture Frame'), c2('Wallpaper'),
+  c1('Television'), c1('Remote Control'), c1('Speaker'), c1('Radio'), c2('Games Console'),
+  c1('Refrigerator'), c1('Freezer'), c1('Oven'), c1('Microwave'), c1('Toaster'),
+  c1('Kettle'), c1('Coffee Maker'), c1('Blender'), c2('Food Processor'), c2('Air Fryer'),
+  c1('Dishwasher'), c1('Kitchen Sink'), c1('Frying Pan'), c1('Saucepan'), c1('Cutting Board'),
+  c1('Knife'), c1('Fork'), c1('Spoon'), c1('Plate'), c1('Bowl'),
+  c1('Mug'), c1('Wine Glass'), c1('Corkscrew'), c1('Can Opener'), c2('Rolling Pin'),
+  c1('Whisk'), c1('Spatula'), c1('Colander'), c2('Measuring Cup'), c2('Oven Mitt'),
+  c1('Washing Machine'), c1('Clothes Dryer'), c1('Iron'), c1('Ironing Board'), c1('Laundry Basket'),
+  c1('Clothes Hanger'), c1('Clothespin'), c2('Lint Roller'), c1('Vacuum Cleaner'), c1('Broom'),
+  c1('Dustpan'), c1('Mop'), c1('Bucket'), c1('Sponge'), c1('Trash Can'),
+  c1('Toilet'), c1('Bathtub'), c1('Shower'), c1('Towel'), c1('Toothbrush'),
+  c1('Toothpaste'), c1('Soap'), c1('Shampoo'), c1('Hairdryer'), c1('Razor'),
+  c1('Toilet Paper'), c2('Bath Mat'), c2('Shower Curtain'), c2('Cotton Swab'), c2('Nail Clippers'),
+  c1('Doorbell'), c1('Door Handle'), c1('Key'), c1('Padlock'), c1('Window'),
+  c1('Staircase'), c1('Fireplace'), c1('Chimney'), c1('Garage'), c1('Mailbox'),
+  c1('Clock'), c1('Alarm Clock'), c1('Calendar'), c1('Candle'), c1('Flashlight'),
+  c1('Light Switch'), c2('Extension Cord'), c2('Power Outlet'), c2('Light Bulb'), c2('Smoke Detector'),
+  c1('Hammer'), c1('Screwdriver'), c1('Wrench'), c1('Nail'), c1('Screw'),
+  c1('Tape Measure'), c1('Ladder'), c2('Toolbox'), c2('Drill'), c2('Duct Tape'),
+  c1('Scissors'), c1('Stapler'), c1('Glue'), c1('Pencil'), c1('Notebook'),
+  c1('Umbrella'), c1('Backpack'), c1('Suitcase'), c1('Wallet'), c1('Sunglasses'),
+  c1('Watch'), c1('Vase'), c1('Houseplant'), c1('Watering Can'), c1('Lawn Mower'),
+  c2('Garden Hose'), c2('Wheelbarrow'), c2('Bird Feeder'), c2('Thermostat'), c2('Fire Extinguisher'),
+  c1('Piggy Bank'), c1('Photo Album'), c1('Jigsaw Puzzle'), c2('Sewing Machine'), c3('Rocking Chair'),
+];
